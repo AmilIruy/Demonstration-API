@@ -1,0 +1,49 @@
+# Build results
+bin/
+obj/
+Debug/
+Release/
+
+# Visual Studio
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln.docstates
+*.userprefs
+
+# ReSharper
+.resharper/
+*.DotSettings.user
+
+# Entity Framework
+*.db
+*.db-shm
+*.db-wal
+Migrations/*.Designer.cs
+
+# Logs
+*.log
+logs/
+
+# NuGet
+.nuget/
+packages/
+*.nupkg
+*.snupkg
+
+# Local user secrets
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+
+# IDE
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Build output
+.artifacts/
+.publish/

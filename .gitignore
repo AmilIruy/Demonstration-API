@@ -1,0 +1,54 @@
+# .NET / C#
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+*.user
+*.suo
+*.sln.docstates
+.vs/
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/mcp.json
+
+# Entity Framework
+*.db
+*.db-shm
+*.db-wal
+
+# User secrets
+appsettings.Development.json
+secrets.json
+
+# Node / Angular (GACT.Web)
+node_modules/
+npm-debug.log
+yarn-error.log
+dist/
+tmp/
+out-tsc/
+bazel-out/
+.angular/cache/
+
+# IDEs
+.idea/
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# System
+.DS_Store
+Thumbs.db
+
+# IDE History
+.history/
+
+# Build artifacts
+__screenshots__/
